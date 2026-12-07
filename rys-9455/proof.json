@@ -1,0 +1,191 @@
+{
+  "page": "http://127.0.0.1:4517/tree",
+  "status": "Updated just now",
+  "columns": [
+    "Person",
+    "Goal",
+    "Agent",
+    "State",
+    "Branch",
+    "Ticket or run",
+    "Pull request"
+  ],
+  "goalBoxes": [
+    "Checkout live",
+    "Docs site live"
+  ],
+  "oneBoxPerGoal": true,
+  "matchesApi": true,
+  "drawn": [
+    {
+      "goal": null,
+      "agents": [
+        {
+          "agent": "Lagoon",
+          "cols": [
+            2
+          ],
+          "rows": [
+            "On you | Misc | Fix README t… | your hands",
+            "On you | Misc | Bump deps | your hands"
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Checkout live (goal)",
+      "agents": [
+        {
+          "agent": "Ada",
+          "cols": [
+            1,
+            2
+          ],
+          "rows": [
+            "Now | Payments | Webhook hand… | running",
+            "Left | Payments | Refunds page | not started"
+          ]
+        },
+        {
+          "agent": "Lin",
+          "cols": [
+            1,
+            2
+          ],
+          "rows": [
+            "Done | Cart | Cart API | ✓ done",
+            "Now | Cart | Cart page | running"
+          ]
+        },
+        {
+          "agent": "Ned",
+          "cols": [
+            1,
+            2
+          ],
+          "rows": [
+            "On you | Tax | Tax rules | your hands",
+            "Left | Goal | Checkout live | not started"
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Docs site live (goal)",
+      "agents": [
+        {
+          "agent": "Mae",
+          "cols": [
+            1,
+            2
+          ],
+          "rows": [
+            "On you | Docs | Docs nav | your hands",
+            "Left | Docs | Search page | not started",
+            "Left | Goal | Docs site li… | not started"
+          ]
+        }
+      ]
+    },
+    {
+      "goal": null,
+      "agents": [
+        {
+          "agent": "By hand",
+          "cols": [
+            2
+          ],
+          "rows": [
+            "Left | Ops | Rotate keys | not started"
+          ]
+        }
+      ]
+    }
+  ],
+  "api": [
+    {
+      "goal": null,
+      "agents": [
+        {
+          "agent": "Lagoon",
+          "cols": [
+            2
+          ],
+          "rows": [
+            "On you | Misc | Fix README t… | your hands",
+            "On you | Misc | Bump deps | your hands"
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Checkout live (goal)",
+      "agents": [
+        {
+          "agent": "Ada",
+          "cols": [
+            1,
+            2
+          ],
+          "rows": [
+            "Now | Payments | Webhook hand… | running",
+            "Left | Payments | Refunds page | not started"
+          ]
+        },
+        {
+          "agent": "Lin",
+          "cols": [
+            1,
+            2
+          ],
+          "rows": [
+            "Done | Cart | Cart API | ✓ done",
+            "Now | Cart | Cart page | running"
+          ]
+        },
+        {
+          "agent": "Ned",
+          "cols": [
+            1,
+            2
+          ],
+          "rows": [
+            "On you | Tax | Tax rules | your hands",
+            "Left | Goal | Checkout live | not started"
+          ]
+        }
+      ]
+    },
+    {
+      "goal": "Docs site live (goal)",
+      "agents": [
+        {
+          "agent": "Mae",
+          "cols": [
+            1,
+            2
+          ],
+          "rows": [
+            "On you | Docs | Docs nav | your hands",
+            "Left | Docs | Search page | not started",
+            "Left | Goal | Docs site li… | not started"
+          ]
+        }
+      ]
+    },
+    {
+      "goal": null,
+      "agents": [
+        {
+          "agent": "By hand",
+          "cols": [
+            2
+          ],
+          "rows": [
+            "Left | Ops | Rotate keys | not started"
+          ]
+        }
+      ]
+    }
+  ]
+}

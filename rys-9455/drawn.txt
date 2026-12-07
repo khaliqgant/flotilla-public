@@ -1,0 +1,20 @@
+Agent: Lagoon (column 2)
+  On you | Misc | Fix README t… | your hands
+  On you | Misc | Bump deps | your hands
+Goal box: Checkout live (goal)
+  Agent: Ada (column 2)
+    Now | Payments | Webhook hand… | running
+    Left | Payments | Refunds page | not started
+  Agent: Lin (column 2)
+    Done | Cart | Cart API | ✓ done
+    Now | Cart | Cart page | running
+  Agent: Ned (column 2)
+    On you | Tax | Tax rules | your hands
+    Left | Goal | Checkout live | not started
+Goal box: Docs site live (goal)
+  Agent: Mae (column 2)
+    On you | Docs | Docs nav | your hands
+    Left | Docs | Search page | not started
+    Left | Goal | Docs site li… | not started
+Agent: By hand (column 2)
+  Left | Ops | Rotate keys | not started

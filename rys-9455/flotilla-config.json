@@ -1,0 +1,10 @@
+{
+  "envFiles": [],
+  "boat": { "apiKey": { "fromEnv": "BOAT_API_KEY" }, "apiUrl": "http://127.0.0.1:7799/api/v1", "namePrefix": "", "type": "small", "ttlSeconds": 3600, "maxBoats": 8, "aiProxy": false },
+  "accounts": { "anthropic": { "vendor": "anthropic", "env": { "ANTHROPIC_API_KEY": { "fromEnv": "ANTHROPIC_API_KEY" } } } },
+  "agents": { "claude": { "harness": "claude", "model": "haiku-5-5", "effort": "low", "accounts": ["anthropic"] } },
+  "defaults": { "claude": { "model": "haiku-5-5", "effort": "low" } },
+  "packs": {},
+  "coordinator": { "model": "claude-haiku-5-5", "account": "anthropic", "checkInMinutes": 60, "watchSeconds": 0 },
+  "setup": { "completedAt": "2026-12-07T00:00:00.000Z" }
+}

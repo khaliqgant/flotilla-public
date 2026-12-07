@@ -1,0 +1,296 @@
+{
+  "meta": {
+    "h1": "Checkout live · Docs site live",
+    "sub": "Goals of Lagoon, Ada, Lin, Ned, Mae, By hand, as flotilla sees its coordinators, boats and work items.",
+    "note": "Waits on you: Docs nav: docs-nav is gone with no pull request\nWaits on you: Tax rules: choose the EU VAT rate source\nWaits on you: Fix README typo: readme-typo is gone with no pull request\nWaits on you: Bump deps: pick the Node version to support",
+    "needs": [
+      "Decide: docs-nav is gone with no pull request (Docs nav)",
+      "Decide: choose the EU VAT rate source (Tax rules)",
+      "Decide: readme-typo is gone with no pull request (Fix README typo)",
+      "Decide: pick the Node version to support (Bump deps)"
+    ],
+    "person": {
+      "label": "You",
+      "title": "You: every coordinator and boat below works for you"
+    },
+    "counts": [
+      {
+        "n": "0/2",
+        "label": "goals met"
+      },
+      {
+        "n": "1/10",
+        "label": "items done"
+      },
+      {
+        "n": "2",
+        "label": "chats running"
+      },
+      {
+        "n": "0",
+        "label": "pull requests open"
+      },
+      {
+        "n": "4",
+        "label": "waiting on you"
+      }
+    ],
+    "at": "2026-12-07T22:36:41.958Z"
+  },
+  "owners": [
+    {
+      "id": "vwrv",
+      "order": 0,
+      "label": "Lagoon",
+      "title": "Coordinator Lagoon (vwrv)\nIts chat is idle\nBoats: readme-typo",
+      "cls": "wait",
+      "at": "2026-12-07T22:36:26.933Z",
+      "goals": [],
+      "branches": [
+        {
+          "label": "Misc",
+          "title": "Misc",
+          "goal": "",
+          "items": [
+            {
+              "l": "Fix README t…",
+              "r": "your hands",
+              "t": "Fix README typo\nWork item w4fbf2a · Misc\nWaits on you: readme-typo is gone with no pull request\nyou since 2026-12-07 22:36 UTC, by flotilla: readme-typo is gone with no pull request\nBoats: readme-typo (ready)\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:36 UTC",
+              "lc": "wait",
+              "rc": "wait",
+              "s": "you",
+              "id": "w4fbf2a"
+            },
+            {
+              "l": "Bump deps",
+              "r": "your hands",
+              "t": "Bump deps\nWork item wdc1915 · Misc\nWaits on you: pick the Node version to support\nyou since 2026-12-07 22:35 UTC, by person: pick the Node version to support\nNotes: Pick the Node version to support\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:35 UTC",
+              "lc": "wait",
+              "rc": "wait",
+              "s": "you",
+              "id": "wdc1915"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "x44u",
+      "order": 1,
+      "label": "Ada",
+      "title": "Coordinator Ada (x44u)\nGoal: Checkout live\nIts chat is idle\nBoats: pay-webhook",
+      "cls": "run",
+      "at": "2026-12-07T22:36:41.954Z",
+      "goals": [
+        {
+          "label": "Checkout live",
+          "cls": "goal",
+          "title": "Goal: Checkout live\nNot met yet\nServed by 3 coordinators: Ada, Lin, Ned\nSet by Ada 2026-12-07 22:33 UTC, Lin 2026-12-07 22:33 UTC, Ned 2026-12-07 22:33 UTC"
+        }
+      ],
+      "branches": [
+        {
+          "label": "Payments",
+          "title": "Payments",
+          "goal": "Checkout live",
+          "items": [
+            {
+              "l": "Webhook hand…",
+              "r": "running",
+              "t": "Webhook handler\nWork item wc084e2 · Payments · goal: Checkout live\nnow since 2026-12-07 22:36 UTC, by flotilla: pay-webhook is working\nBoats: pay-webhook (working)\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:36 UTC",
+              "lc": "person",
+              "rc": "run",
+              "s": "now",
+              "id": "wc084e2"
+            },
+            {
+              "l": "Refunds page",
+              "r": "not started",
+              "t": "Refunds page\nWork item wac0109 · Payments · goal: Checkout live\nleft since 2026-12-07 22:33 UTC, by x44u: planned\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:33 UTC",
+              "lc": "future",
+              "rc": "future",
+              "s": "left",
+              "id": "wac0109"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ua8n",
+      "order": 2,
+      "label": "Lin",
+      "title": "Coordinator Lin (ua8n)\nGoal: Checkout live\nIts chat is idle\nBoats: cart-page",
+      "cls": "run",
+      "at": "2026-12-07T22:36:41.958Z",
+      "goals": [
+        {
+          "label": "Checkout live",
+          "cls": "goal",
+          "title": "Goal: Checkout live\nNot met yet\nServed by 3 coordinators: Ada, Lin, Ned\nSet by Ada 2026-12-07 22:33 UTC, Lin 2026-12-07 22:33 UTC, Ned 2026-12-07 22:33 UTC"
+        }
+      ],
+      "branches": [
+        {
+          "label": "Cart",
+          "title": "Cart",
+          "goal": "Checkout live",
+          "items": [
+            {
+              "l": "Cart API",
+              "r": "✓ done",
+              "t": "Cart API\nWork item w50ad14 · Cart · goal: Checkout live\ndone since 2026-12-07 22:35 UTC, by person: cart API checked by hand\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:35 UTC",
+              "lc": "person",
+              "rc": "agent",
+              "s": "done",
+              "id": "w50ad14"
+            },
+            {
+              "l": "Cart page",
+              "r": "running",
+              "t": "Cart page\nWork item w7f7ac3 · Cart · goal: Checkout live\nnow since 2026-12-07 22:36 UTC, by flotilla: cart-page is working\nBoats: cart-page (working)\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:36 UTC",
+              "lc": "person",
+              "rc": "run",
+              "s": "now",
+              "id": "w7f7ac3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vdx7",
+      "order": 3,
+      "label": "Ned",
+      "title": "Coordinator Ned (vdx7)\nGoal: Checkout live\nIts chat is idle",
+      "cls": "wait",
+      "at": "2026-12-07T22:35:26.409Z",
+      "goals": [
+        {
+          "label": "Checkout live",
+          "cls": "goal",
+          "title": "Goal: Checkout live\nNot met yet\nServed by 3 coordinators: Ada, Lin, Ned\nSet by Ada 2026-12-07 22:33 UTC, Lin 2026-12-07 22:33 UTC, Ned 2026-12-07 22:33 UTC"
+        }
+      ],
+      "branches": [
+        {
+          "label": "Tax",
+          "title": "Tax",
+          "goal": "Checkout live",
+          "items": [
+            {
+              "l": "Tax rules",
+              "r": "your hands",
+              "t": "Tax rules\nWork item w2ecc43 · Tax · goal: Checkout live\nWaits on you: choose the EU VAT rate source\nyou since 2026-12-07 22:35 UTC, by person: choose the EU VAT rate source\nNotes: Tax part of the shared Checkout live goal. Planned only; no boat launched.\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:35 UTC",
+              "lc": "wait",
+              "rc": "wait",
+              "s": "you",
+              "id": "w2ecc43"
+            }
+          ]
+        },
+        {
+          "label": "Goal",
+          "title": "Goal",
+          "goal": "Checkout live",
+          "items": [
+            {
+              "l": "Checkout live",
+              "r": "not started",
+              "t": "Checkout live\nWork item w513de6 · Goal · goal: Checkout live\nleft since 2026-12-07 22:33 UTC, by x44u: planned\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:33 UTC\nOne end step for the goal, which Ada, Lin, Ned serve; each keeps its own:\n  Ada: work item w513de6, not started\n  Lin: work item w9c5f09, not started\n  Ned: work item w73278b, not started",
+              "lc": "future",
+              "rc": "future",
+              "s": "left",
+              "id": "w513de6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "js53",
+      "order": 4,
+      "label": "Mae",
+      "title": "Coordinator Mae (js53)\nGoal: Docs site live\nIts chat is idle\nBoats: docs-nav",
+      "cls": "wait",
+      "at": "2026-12-07T22:36:26.928Z",
+      "goals": [
+        {
+          "label": "Docs site live",
+          "cls": "goal",
+          "title": "Goal: Docs site live\nNot met yet\nSet by the coordinator 2026-12-07 22:33 UTC"
+        }
+      ],
+      "branches": [
+        {
+          "label": "Docs",
+          "title": "Docs",
+          "goal": "Docs site live",
+          "items": [
+            {
+              "l": "Docs nav",
+              "r": "your hands",
+              "t": "Docs nav\nWork item wfdc1d2 · Docs · goal: Docs site live\nWaits on you: docs-nav is gone with no pull request\nyou since 2026-12-07 22:36 UTC, by flotilla: docs-nav is gone with no pull request\nBoats: docs-nav (ready)\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:36 UTC",
+              "lc": "wait",
+              "rc": "wait",
+              "s": "you",
+              "id": "wfdc1d2"
+            },
+            {
+              "l": "Search page",
+              "r": "not started",
+              "t": "Search page\nWork item we4b846 · Docs · goal: Docs site live\nleft since 2026-12-07 22:33 UTC, by js53: planned\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:33 UTC",
+              "lc": "future",
+              "rc": "future",
+              "s": "left",
+              "id": "we4b846"
+            }
+          ]
+        },
+        {
+          "label": "Goal",
+          "title": "Goal",
+          "goal": "Docs site live",
+          "items": [
+            {
+              "l": "Docs site li…",
+              "r": "not started",
+              "t": "Docs site live\nWork item w15acb9 · Goal · goal: Docs site live\nleft since 2026-12-07 22:33 UTC, by js53: planned\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:33 UTC",
+              "lc": "future",
+              "rc": "future",
+              "s": "left",
+              "id": "w15acb9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "by-hand",
+      "order": 5,
+      "label": "By hand",
+      "title": "Work no coordinator owns\nIts chat is idle",
+      "cls": "agent",
+      "at": "2026-12-07T22:33:39.216Z",
+      "goals": [],
+      "branches": [
+        {
+          "label": "Ops",
+          "title": "Ops",
+          "goal": "",
+          "items": [
+            {
+              "l": "Rotate keys",
+              "r": "not started",
+              "t": "Rotate keys\nWork item w39c359 · Ops\nleft since 2026-12-07 22:33 UTC, by person: planned\nPlanned 2026-12-07 22:33 UTC, changed 2026-12-07 22:33 UTC",
+              "lc": "future",
+              "rc": "future",
+              "s": "left",
+              "id": "w39c359"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
